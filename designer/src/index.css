@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #0A192F;
+  --color-brand-gold: #C5A028;
+  --color-brand-light: #0D253F;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-brand-blue text-white antialiased selection:bg-brand-gold selection:text-brand-blue;
+}
